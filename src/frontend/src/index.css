@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* VistaSync Design Tokens */
+    /* Primary Blue #2563EB → oklch(0.516 0.221 263.8) */
+    --vs-blue: 0.516 0.221 263.8;
+    /* Healthcare Green #22C55E → oklch(0.697 0.196 151.6) */
+    --vs-green: 0.697 0.196 151.6;
+    /* Text primary #0F172A */
+    --vs-text-primary: 0.12 0.025 264;
+    /* Text secondary #475569 */
+    --vs-text-secondary: 0.45 0.04 250;
+    /* Light blue background #F0F7FF */
+    --vs-blue-light: 0.97 0.018 250;
+    /* Deep blue for hospitals section */
+    --vs-deep-blue: 0.27 0.14 264;
+
+    --background: 1 0 0;
+    --foreground: 0.12 0.025 264;
+    --card: 1 0 0;
+    --card-foreground: 0.12 0.025 264;
+    --popover: 1 0 0;
+    --popover-foreground: 0.12 0.025 264;
+    --primary: 0.516 0.221 263.8;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.97 0.018 250;
+    --secondary-foreground: 0.12 0.025 264;
+    --muted: 0.96 0.01 250;
+    --muted-foreground: 0.45 0.04 250;
+    --accent: 0.697 0.196 151.6;
+    --accent-foreground: 1 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.92 0.01 250;
+    --input: 0.93 0.01 250;
+    --ring: 0.516 0.221 263.8;
+    --chart-1: 0.516 0.221 263.8;
+    --chart-2: 0.697 0.196 151.6;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.145 0 0;
+    --sidebar-primary: 0.516 0.221 263.8;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.97 0.018 250;
+    --sidebar-accent-foreground: 0.12 0.025 264;
+    --sidebar-border: 0.92 0.01 250;
+    --sidebar-ring: 0.516 0.221 263.8;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", "Plus Jakarta Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+    opacity: 0;
+  }
+
+  .fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+    opacity: 0;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .animate-delay-100 {
+    animation-delay: 100ms;
+  }
+  .animate-delay-200 {
+    animation-delay: 200ms;
+  }
+  .animate-delay-300 {
+    animation-delay: 300ms;
+  }
+  .animate-delay-400 {
+    animation-delay: 400ms;
+  }
+  .animate-delay-500 {
+    animation-delay: 500ms;
+  }
+
+  .section-visible .animate-on-scroll {
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+}
